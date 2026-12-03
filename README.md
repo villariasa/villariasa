@@ -132,6 +132,13 @@ A modern, **100% private in-browser invoice & thermal receipt generator**. Zero 
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=villariasa&hide_border=true&background=00000000&ring=8B7CFF&fire=38D9F5&currStreakLabel=8B7CFF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=C9D1D9&dates=8B949E">
+    <img src="https://streak-stats.demolab.com?user=villariasa&hide_border=true&background=00000000&ring=6E56CF&fire=0E7490&currStreakLabel=6E56CF&sideLabels=24292F&currStreakNum=24292F&sideNums=24292F&dates=57606A" alt="GitHub streak stats">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-light.svg">
     <img src="./assets/contrib-light.svg" alt="Contributions over the last 12 months" width="900">
